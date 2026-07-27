@@ -1,0 +1,102 @@
+{
+  "example_omissions": [
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1301,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1305,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "64",
+      "line": 1308,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "64",
+      "line": 1312,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1337,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1341,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "64",
+      "line": 1344,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "64",
+      "line": 1348,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1373,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    },
+    {
+      "dataset": "trec",
+      "eval_budget": "32",
+      "line": 1377,
+      "n_classes": 6,
+      "omitted_zero_classes": [
+        "0"
+      ]
+    }
+  ],
+  "interpretation": "eval_class_counts omits classes with zero sampled examples; counts sum to n_eval_examples for every row. Raw evidence is not overwritten.",
+  "raw_csv": "19_Evaluation-Budget-Robustness/01_experiment/raw_data/formal_matrix_20260726/formal_matrix_raw_results_20260726.csv",
+  "raw_sha256": "853946bc19a108717a6a513e60c03e07723eaf57aeb9952c1df2af30d16feaf5",
+  "row_count": 6480,
+  "rows_with_omitted_zero_classes": 468,
+  "status": "PASS_ZERO_CLASS_OMISSION_DOCUMENTED",
+  "sum_mismatch_count": 0,
+  "sum_mismatch_examples": []
+}

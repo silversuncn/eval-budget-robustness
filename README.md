@@ -5,7 +5,7 @@
 
 ## Overview
 
-This repository contains a sanitized reproduction bundle for a low-resource text-classification study on how evaluation sample size affects empirical method ranking and false winner selection. The bundle includes the formal result matrix, analysis script, cached summary files, paper figures, lightweight tests, and dependency notes needed to reproduce the reported decision-risk summaries.
+This repository contains a sanitized reproduction bundle for a low-resource text-classification study on how evaluation sample size affects empirical method ranking and false winner selection. Repository URL: <https://github.com/silversuncn/eval-budget-robustness>. The bundle includes the formal result matrix, analysis script, cached summary files, paper figures, lightweight tests, and dependency notes needed to reproduce the reported decision-risk summaries.
 
 The formal matrix contains 6480 raw rows and the analysis pipeline produces 360 aggregated rows. The experiment covers five datasets, three probe methods, four training budgets, three training seeds, five numeric evaluation budgets, and deterministic full-anchor evidence. Primary paired inference is performed over decision cells keyed by dataset, training budget, training seed, and evaluation seed; each dataset/train-budget stratum has 21 primary paired decision cells.
 

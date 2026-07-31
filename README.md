@@ -29,7 +29,9 @@ The formal matrix contains 6480 raw rows and the analysis pipeline produces 360 
 │   ├── false_selection_by_budget.png # False-selection figure
 │   ├── false_selection_by_budget.pdf # PDF version of false-selection figure
 │   ├── rank_stability_by_budget.png  # Rank-stability figure
-│   └── rank_stability_by_budget.pdf  # PDF version of rank-stability figure
+│   ├── rank_stability_by_budget.pdf  # PDF version of rank-stability figure
+│   ├── progressive_budget_trend.png  # Progressive-budget trend figure
+│   └── progressive_budget_trend.pdf  # PDF version of progressive-budget trend figure
 ├── src/
 │   └── analyze_evaluation_budget.py  # Analysis, aggregation, tables, and figures
 └── tests/
@@ -86,7 +88,6 @@ Each dataset/train-budget stratum has `3 train seeds × 7 evaluation seeds = 21`
 | PyTorch | 2.11.0+cu128 |
 | CUDA | 12.8 |
 | Transformers | 5.4.0 |
-| PEFT | 0.18.1 |
 | Datasets | 4.8.4 |
 | scikit-learn | 1.8.0 |
 
